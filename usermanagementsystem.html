@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRUD Table</title>
+</head>
+<link rel="stylesheet" href="./table.css">
+<body>
+
+<h2>User Details</h2>
+
+<div class="row1">
+    <input type="text" id="sai" placeholder="Username">
+    <input type="text" id="sasi" placeholder="Batch">
+    <input type="text" id="varun" placeholder="City">
+</div>
+
+<div class="row2">
+    <input type="text" id="updateinput" placeholder="Enter name to update">
+    <input type="text" id="deleteinput" placeholder="Enter name to delete">
+</div>
+
+<div class="buttons">
+    <button type="button" onclick="addBtn()">Add</button>
+    <button type="button" id="update">Update</button>
+    <button type="button" id="buttond">Delete</button>
+</div>
+
+<table border="1" id="table"></table>
+
+<script src="table.js"></script>
+
+</body>
+</html>
